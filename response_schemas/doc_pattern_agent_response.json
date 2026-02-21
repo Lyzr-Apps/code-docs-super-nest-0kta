@@ -1,0 +1,24 @@
+{
+  "agent_name": "Doc Pattern Agent",
+  "agent_id": "6999030c5d48e92ad9e3aaa4",
+  "description": "Reads existing Notion documentation pages to extract formatting patterns, section structures, terminology conventions, and style guidelines",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "formatting_patterns": "string",
+    "section_structures": "string",
+    "terminology_conventions": "string",
+    "style_guidelines": "string",
+    "existing_pages_analyzed": "string"
+  },
+  "example_response": {
+    "status": "success",
+    "formatting_patterns": "H1 for page titles, H2 for major sections, H3 for subsections. Code blocks use language-specific syntax highlighting. Tables for parameter lists.",
+    "section_structures": "Overview > Prerequisites > Installation > Configuration > API Reference > Examples > Troubleshooting",
+    "terminology_conventions": "Use 'endpoint' not 'route', 'payload' not 'body', capitalize service names",
+    "style_guidelines": "Second person imperative tone, present tense, no contractions, spell out abbreviations on first use",
+    "existing_pages_analyzed": "API Reference (v2.1), Getting Started Guide, Architecture Overview, Deployment Guide - 4 pages total"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "workflow": "DocSync - Automated Technical Documentation Agent",
+  "pattern": "hybrid_manager_subagent_plus_independent",
+  "agents": {
+    "manager": {
+      "agent_id": "6999032b5d48e92ad9e3aaa8",
+      "name": "Documentation Orchestrator",
+      "type": "manager",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "6999030b8cfc4d116987bbeb",
+        "6999030c5d48e92ad9e3aaa4",
+        "6999031a53c66045a08fa2de"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "6999030b8cfc4d116987bbeb",
+        "name": "Code Analysis Agent",
+        "type": "sub_agent",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "tools": ["github"]
+      },
+      {
+        "agent_id": "6999030c5d48e92ad9e3aaa4",
+        "name": "Doc Pattern Agent",
+        "type": "sub_agent",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "tools": ["notion"]
+      },
+      {
+        "agent_id": "6999031a53c66045a08fa2de",
+        "name": "Doc Writer Agent",
+        "type": "sub_agent",
+        "provider": "anthropic",
+        "model": "claude-sonnet-4-5",
+        "tools": []
+      }
+    ],
+    "independent": [
+      {
+        "agent_id": "6999033b53c66045a08fa2e0",
+        "name": "Notion Publisher Agent",
+        "type": "independent",
+        "provider": "openai",
+        "model": "gpt-4.1",
+        "tools": ["notion"]
+      }
+    ]
+  },
+  "agent_ids": {
+    "documentation_orchestrator": "6999032b5d48e92ad9e3aaa8",
+    "code_analysis_agent": "6999030b8cfc4d116987bbeb",
+    "doc_pattern_agent": "6999030c5d48e92ad9e3aaa4",
+    "doc_writer_agent": "6999031a53c66045a08fa2de",
+    "notion_publisher_agent": "6999033b53c66045a08fa2e0"
+  },
+  "integrations": {
+    "github": {
+      "used_by": ["Code Analysis Agent"],
+      "actions": ["GITHUB_CREATE_AN_ISSUE_COMMENT", "GITHUB_COMPARE_TWO_COMMITS"]
+    },
+    "notion": {
+      "used_by": ["Doc Pattern Agent", "Notion Publisher Agent"],
+      "actions": [
+        "NOTION_SEARCH_NOTION_PAGE",
+        "NOTION_FETCH_PAGE_CONTENTS",
+        "NOTION_FETCH_DATA",
+        "NOTION_CREATE_NOTION_PAGE",
+        "NOTION_ADD_PAGE_CONTENT",
+        "NOTION_UPDATE_PAGE"
+      ]
+    }
+  }
+}

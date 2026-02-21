@@ -1,0 +1,26 @@
+{
+  "agent_name": "Doc Writer Agent",
+  "agent_id": "6999031a53c66045a08fa2de",
+  "description": "Synthesizes code analysis results with documentation patterns to generate structured technical documentation including API docs, changelogs, setup guides, and architecture notes",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "api_documentation": "string",
+    "changelog": "string",
+    "release_notes": "string",
+    "setup_guide": "string",
+    "architecture_notes": "string",
+    "generation_summary": "string"
+  },
+  "example_response": {
+    "status": "success",
+    "api_documentation": "## API Reference\n\n### POST /api/v2/users\nCreate a new user...",
+    "changelog": "## [2.1.0] - 2026-02-21\n### Added\n- User management endpoints...",
+    "release_notes": "## Release 2.1.0\nThis release introduces user management capabilities...",
+    "setup_guide": "## Setup Guide\n### Prerequisites\n- Node.js 18+...",
+    "architecture_notes": "## Architecture\n### UserService Module\nThe new UserService follows...",
+    "generation_summary": "Generated 5 documentation sections covering 3 new endpoints, 1 modified endpoint, and architectural changes"
+  }
+}

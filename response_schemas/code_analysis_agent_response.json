@@ -1,0 +1,26 @@
+{
+  "agent_name": "Code Analysis Agent",
+  "agent_id": "6999030b8cfc4d116987bbeb",
+  "description": "Analyzes GitHub pull requests, code diffs, commit messages, and release tags to extract technical changes, new endpoints, and architectural modifications",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "repository": "string",
+    "changes_summary": "string",
+    "endpoints_detected": "string",
+    "architectural_changes": "string",
+    "commits_analyzed": "string",
+    "pr_details": "string"
+  },
+  "example_response": {
+    "status": "success",
+    "repository": "org/repo-name",
+    "changes_summary": "Added 3 new endpoints, modified authentication middleware, updated database schema",
+    "endpoints_detected": "NEW: POST /api/v2/users, GET /api/v2/users/:id, DELETE /api/v2/users/:id | MODIFIED: PUT /api/v1/auth/login",
+    "architectural_changes": "Introduced new UserService module, migrated from REST to GraphQL for user queries",
+    "commits_analyzed": "15 commits across 3 PRs: feat: add user management (#42), fix: auth token expiry (#43), refactor: database layer (#44)",
+    "pr_details": "PR #42: Add User Management - 12 files changed, +450/-30 lines"
+  }
+}

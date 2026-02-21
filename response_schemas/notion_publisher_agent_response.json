@@ -1,0 +1,24 @@
+{
+  "agent_name": "Notion Publisher Agent",
+  "agent_id": "6999033b53c66045a08fa2e0",
+  "description": "Publishes approved documentation drafts to Notion, creating new pages or updating existing ones with proper versioning, timestamps, and section hierarchy",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "published_pages": "string",
+    "notion_links": "string",
+    "version_number": "string",
+    "timestamp": "string",
+    "sections_published": "string"
+  },
+  "example_response": {
+    "status": "success",
+    "published_pages": "API Reference v2.1, Changelog, Release Notes 2.1.0, Setup Guide, Architecture Overview",
+    "notion_links": "https://notion.so/api-reference-v21-abc123, https://notion.so/changelog-def456",
+    "version_number": "2.1.0",
+    "timestamp": "2026-02-21T10:35:00Z",
+    "sections_published": "API Documentation, Changelog, Release Notes, Setup Guide, Architecture Notes"
+  }
+}

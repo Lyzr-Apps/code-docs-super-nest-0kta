@@ -1,0 +1,32 @@
+{
+  "agent_name": "Documentation Orchestrator",
+  "agent_id": "6999032b5d48e92ad9e3aaa8",
+  "description": "Coordinates code analysis, pattern extraction, and doc generation sub-agents; aggregates into a unified documentation draft",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "documentation_draft": "string",
+    "api_documentation": "string",
+    "changelog": "string",
+    "release_notes": "string",
+    "setup_guide": "string",
+    "architecture_notes": "string",
+    "code_analysis_summary": "string",
+    "pattern_analysis_summary": "string",
+    "generation_metadata": "string"
+  },
+  "example_response": {
+    "status": "success",
+    "documentation_draft": "Complete unified documentation for release 2.1.0...",
+    "api_documentation": "## API Reference\n\n### POST /api/v2/users...",
+    "changelog": "## [2.1.0] - 2026-02-21\n### Added...",
+    "release_notes": "## Release 2.1.0\nThis release introduces...",
+    "setup_guide": "## Setup Guide\n### Prerequisites...",
+    "architecture_notes": "## Architecture\n### UserService Module...",
+    "code_analysis_summary": "Analyzed 15 commits across 3 PRs, detected 3 new endpoints and 1 architectural change",
+    "pattern_analysis_summary": "Extracted patterns from 4 existing documentation pages, identified H1-H3 hierarchy and imperative tone",
+    "generation_metadata": "Generated at 2026-02-21T10:30:00Z, 5 sections, matched 4 style patterns"
+  }
+}
